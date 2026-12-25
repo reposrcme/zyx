@@ -4,21 +4,23 @@ import type { App, Source, SourceVersion } from './types'
 import { updateToSourceVersion } from './utils'
 
 const appTemplate: Omit<App, 'versions'> = {
-  name: 'PiliPlus',
-  bundleIdentifier: 'com.example.piliplus',
-  developerName: 'bggRGjQaUbCoE',
-  subtitle: '使用Flutter开发的BiliBili第三方客户端',
-  localizedDescription: '使用Flutter开发的BiliBili第三方客户端',
+  name: 'Zyx',
+  bundleIdentifier: 'com.henrywizzrd.zyx',
+  developerName: 'henrywizzrd',
+  subtitle:
+    'A customizable music player for iPhone and Android — vinyl player, live themes, Apple Music–style dock, offline downloads',
+  localizedDescription:
+    'A customizable music player for iPhone and Android — vinyl player, live themes, Apple Music–style dock, offline downloads',
   iconURL:
-    'https://raw.githubusercontent.com/bggRGjQaUbCoE/PiliPlus/main/assets/images/logo/logo.png',
-  tintColor: '#5cb67b',
+    'https://raw.githubusercontent.com/henrywizzrd/zyx/main/assets/icon.png',
+  tintColor: '#F1E6C9',
   category: 'entertainment',
   screenshots: {
     iphone: [
-      'https://raw.githubusercontent.com/bggRGjQaUbCoE/PiliPlus/main/assets/screenshots/510shots_so.png',
-      'https://raw.githubusercontent.com/bggRGjQaUbCoE/PiliPlus/main/assets/screenshots/174shots_so.png',
-      'https://raw.githubusercontent.com/bggRGjQaUbCoE/PiliPlus/main/assets/screenshots/850shots_so.png',
-      'https://raw.githubusercontent.com/bggRGjQaUbCoE/PiliPlus/main/assets/screenshots/main_screen.png',
+      'https://raw.githubusercontent.com/henrywizzrd/zyx/main/docs/screenshots/portrait.png',
+      'https://raw.githubusercontent.com/henrywizzrd/zyx/main/docs/screenshots/landscape-player.png',
+      'https://raw.githubusercontent.com/henrywizzrd/zyx/main/docs/screenshots/landscape-home.png',
+      'https://raw.githubusercontent.com/henrywizzrd/zyx/main/docs/screenshots/landscape-lyrics.png',
     ],
   },
   appPermissions: {
@@ -72,9 +74,9 @@ export const generateSource = async (versionCount: number): Promise<Source> => {
   }))
 
   const source: Source = {
-    name: 'PiliPlus Source',
+    name: 'Zyx Source',
     iconURL: appTemplate.iconURL,
-    website: 'https://github.com/bggRGjQaUbCoE/PiliPlus',
+    website: 'https://github.com/henrywizzrd/zyx',
     tintColor: appTemplate.tintColor,
     featuredApps: [appTemplate.bundleIdentifier],
     apps: [...apps],
