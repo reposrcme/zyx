@@ -40,40 +40,6 @@
           "minOSVersion": "14.0"
         }
       ]
-    },
-    {
-      "name": "Zyx",
-      "bundleIdentifier": "com.henrywizzrd.zyx",
-      "developerName": "henrywizzrd",
-      "subtitle": "A customizable music player for iPhone and Android — vinyl player, live themes, Apple Music–style dock, offline downloads",
-      "localizedDescription": "A customizable music player for iPhone and Android — vinyl player, live themes, Apple Music–style dock, offline downloads",
-      "iconURL": "https://raw.githubusercontent.com/henrywizzrd/zyx/main/assets/icon.png",
-      "tintColor": "#F1E6C9",
-      "category": "entertainment",
-      "screenshots": {
-        "iphone": [
-          "https://raw.githubusercontent.com/henrywizzrd/zyx/main/docs/screenshots/portrait.png",
-          "https://raw.githubusercontent.com/henrywizzrd/zyx/main/docs/screenshots/landscape-player.png",
-          "https://raw.githubusercontent.com/henrywizzrd/zyx/main/docs/screenshots/landscape-home.png",
-          "https://raw.githubusercontent.com/henrywizzrd/zyx/main/docs/screenshots/landscape-lyrics.png"
-        ]
-      },
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "versions": [
-        {
-          "version": "test-build-695",
-          "date": "2026-12-24T02:47:28Z",
-          "subtitle": "Bản build thử nghiệm từ nhánh `v1.5.0` (commit 211531cde539db1faf43c0fe5807969c2705b9cf).\n- Android: tải `Zyx.apk` rồi cài thẳng lên máy.\n- Old 32-bit Android phones (Zyx.apk will not install): `Zyx-32bit.apk`.\n- iPhone: tải `Zyx-unsigned.ipa`, ký và cài bằng ESign / Sideloadly.",
-          "localizedDescription": "Bản build thử nghiệm từ nhánh `v1.5.0` (commit 211531cde539db1faf43c0fe5807969c2705b9cf).\n- Android: tải `Zyx.apk` rồi cài thẳng lên máy.\n- Old 32-bit Android phones (Zyx.apk will not install): `Zyx-32bit.apk`.\n- iPhone: tải `Zyx-unsigned.ipa`, ký và cài bằng ESign / Sideloadly.",
-          "downloadURL": "https://github.com/henrywizzrd/zyx/releases/download/test-build-695/Zyx-unsigned.ipa",
-          "size": 46669849,
-          "buildVersion": "695",
-          "minOSVersion": "14.0"
-        }
-      ]
     }
   ],
   "news": []
